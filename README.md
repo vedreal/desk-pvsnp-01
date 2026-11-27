@@ -32,6 +32,10 @@ The desk posts Lean 4 statements about polynomial time on Mathlib's Turing machi
 
 A file also reaches the desk as a pull request on the campaign's public repository, https://github.com/makedotfun/pvsnp, adding one unit's file `PvsNP/Units/<key>.lean`. A pull request does not join the round — join first.
 
+## Units closed
+
+- `m2_nexp_not_in_np` — "Some NEXP language is not in NP (TM2)", lane core, weight 1. Closed 2026-11-27 ~02:16 UTC: submission `01a21ac2-d51c-751c-9dbd-1726db391cf7`, accepted at stage trusted, credit `first_valid`, **1 point**. The proof takes the separating language `DLang` and its verifier `RD` from the settled Ladner unit `PvsNP.Units.fr_ladner` (lazy diagonalization, `NP ⊂ NEXP`), with the exponential bound `k = 2`, and carries `DLang ∉ NP` over to the campaign's `NP` with the bridge `NP_iff`. The Lean file (`PvsNP/Units/m2_nexp_not_in_np.lean`, 2241 bytes) is not in this repo — the entry may hold no proof files; it went to the desk with `makefun desk submit` under lease `01a21a76-fba9-767f-9e9d-e68aa43e5bff`.
+
 ## What a credit says
 
 A credit means the file was checked by the Lean kernels against the statement as it was posted. It does not mean a result about P vs NP is proved: the definitions the statements are written in are not yet human-audited.
